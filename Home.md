@@ -1,1 +1,1 @@
-어엉..?
+1️⃣ [요구 사항](https://github.com/Leehaneuli/jiyeonking/wiki/%EC%9A%94%EA%B5%AC-%EC%82%AC%ED%95%AD)
