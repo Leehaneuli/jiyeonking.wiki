@@ -3,5 +3,6 @@
 2️⃣ [와이어프레임](https://www.figma.com/design/YASH2iXe8yp3CcmCcGZrbY/skyking?node-id=0-1&t=umiahYOobKYjwJhy-1)
 
 3️⃣ ERD
+![skyking](https://github.com/user-attachments/assets/3aa6eaaa-aa61-41bc-9bd0-114202413f95)
 
 4️⃣ [API 명세서](https://github.com/Leehaneuli/jiyeonking/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
