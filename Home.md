@@ -5,4 +5,4 @@
 3️⃣ ERD
 ![skyking (1)](https://github.com/user-attachments/assets/4735e444-7cec-4aa2-b69c-a2630cf8c769)
 
-4️⃣ [API 명세서](https://github.com/Leehaneuli/jiyeonking/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
+4️⃣ [API 명세서](https://documenter.getpostman.com/view/35010441/2sAYdeKWUg)
